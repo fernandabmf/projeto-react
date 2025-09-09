@@ -1,0 +1,149 @@
+.container {
+  display: flex;
+  align-items: center;
+  flex-direction: column;
+  padding-top: 100px;
+
+  & .edit {
+    padding-left: 125px;
+  }
+}
+
+h1 {
+  color: #02202c;
+  font-size: 28px;
+  text-align: center;
+}
+
+form {
+  display: flex;
+  flex-direction: column;
+  gap: 30px;
+  padding: 30px;
+  border-radius: 10px;
+  background-color: #56a3be;
+  max-width: 50%;
+  width: 400px;
+  margin-bottom: 20px;
+
+  & button {
+    border-radius: 30px;
+    background-color: #86cee9;
+    height: 40px;
+    border: none;
+    font-weight: bold;
+    cursor: pointer;
+  }
+
+  & button:hover {
+    opacity: 0.8;
+  }
+
+  & input {
+    border: 1px solid #62b5d3;
+    border-radius: 30px;
+    height: 40px;
+    background-color: #a8d7e7;
+    color: #02202c;
+    font-size: 16px;
+    padding-left: 10px;
+    outline: none;
+  }
+}
+
+.card {
+  display: flex;
+  justify-content: space-between;
+  background-color: #56a3be;
+  margin: 10px;
+  padding: 10px;
+  width: 400px;
+  border-radius: 10px;
+
+  & p {
+    color: #02202c;
+    font-weight: bold;
+
+    & span {
+      font-weight: normal;
+    }
+  }
+
+  & button {
+    background-color: transparent;
+    border: none;
+    cursor: pointer;
+
+    & img {
+      width: 30px;
+      height: 20px;
+    }
+  }
+
+
+  & button:hover {
+    opacity: 0.5;
+  }
+}
+
+.modal-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100vw;
+  height: 100vh;
+  background: rgba(0, 0, 0, 0.6);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 1000;
+}
+
+.modal {
+  background: #4f8aa0;
+  padding: 20px;
+  border-radius: 12px;
+  width: 400px;
+  max-width: 100%;
+
+  & form {
+    padding: 20px;
+    border-radius: 12px;
+    width: 400px;
+    max-width: 100%;
+    height: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    & input {
+      border: 1px solid #62b5d3;
+      border-radius: 30px;
+      height: 40px;
+      background-color: #a8d7e7;
+      color: #02202c;
+      font-size: 16px;
+      padding-left: 10px;
+      outline: none;
+    }
+  }
+
+}
+
+.modal-actions {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 15px;
+
+  & button {
+    border-radius: 30px;
+    height: 40px;
+    width: 100px;
+    border: none;
+    font-weight: bold;
+    cursor: pointer;
+    margin-right: 10px;
+  }
+
+
+}
